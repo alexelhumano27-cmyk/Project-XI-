@@ -1,0 +1,40 @@
+nav {
+  background-color: #333;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 10;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Lucida Console', monospace; /* Cambia la fuente */
+  border: 2px solid white;                 /* Agrega un marco a cada palabra */
+  padding: 5px 10px;                        /* Espacio dentro del marco */
+  margin: 5px;                              /* Espacio entre cada palabra */
+  display: inline-block;                   /* Permite aplicar padding y margen correctamente */
+  border-radius: 4px;                      /* (Opcional) Esquinas redondeadas */
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+/* Fonde de la pagina */
+body {
+  background-image: url(https://uploads.onecompiler.io/43mpfbqfg/43suddptk/principalisima.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
